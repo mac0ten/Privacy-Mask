@@ -8,7 +8,8 @@ Gallery Privacy Mask Protect helps you find and redact private information in sc
 
 - Image scanning and redaction are designed to run on your device.
 - The app does not upload your screenshots or photos for scanning or redaction.
-- The app does not sell personal data, show ads, or use an account system.
+- The app does not sell personal data or use an account system.
+- The app displays ads through Google AdMob.
 - The optional OpenAI privacy-filter model is downloaded to your device and used locally when enabled.
 
 ## Information the app accesses
@@ -20,6 +21,7 @@ The app may access:
 - Basic image metadata from Android MediaStore, such as display name, size, folder name, and modified date, so the gallery can be shown and sorted.
 - Text, face, barcode, QR code, and privacy-detection results created while scanning an image.
 - App settings, such as privacy mode, redaction style, face detection, barcode detection, metadata stripping, overwrite behavior, and local model preferences.
+- Advertising identifiers and ad interaction signals used by Google AdMob to load, measure, and protect ads from abuse, subject to Google's policies and user device settings.
 
 ## How the app uses this information
 
@@ -43,6 +45,12 @@ If you choose to download the OpenAI privacy-filter model, the app uses the inte
 Downloading model files can expose normal network information, such as your IP address, to the model hosting provider. The app does not send your photos, screenshots, OCR text, or redaction results as part of that model download.
 
 You can remove downloaded model files from Settings.
+
+## Advertising
+
+The app uses Google AdMob to show ads, including native ads in the image list and rewarded interstitial ads during some export or batch-processing flows. AdMob may collect or use device information, advertising identifiers, approximate location derived from network information, ad performance data, and interaction signals to deliver, measure, limit, and protect ads.
+
+The app does not send your screenshots, photos, OCR text, scan results, or redaction results to AdMob for ad targeting. AdMob receives ad requests and standard ad-related signals required by the Google Mobile Ads SDK.
 
 ## Local storage
 
@@ -71,9 +79,9 @@ The app can receive images shared from other apps. Shared images are processed u
 
 ## Data sharing
 
-The app does not sell your personal data. The app does not include an account system, ads, or analytics based on the current project implementation.
+The app does not sell your personal data. The app does not include an account system or app-owned analytics based on the current project implementation.
 
-The app may contact external servers only for optional model downloads or normal platform/library behavior required by Android and Google ML Kit. The app does not intentionally upload your images or detection results.
+The app may contact external servers for optional model downloads, Google AdMob ads, or normal platform/library behavior required by Android and Google ML Kit. The app does not intentionally upload your images or detection results.
 
 ## Your controls
 
@@ -83,6 +91,7 @@ You can:
 - Use Android selected-photo access where available.
 - Turn detection options on or off in Settings.
 - Remove the downloaded privacy model in Settings.
+- Reset or limit your advertising ID in Android settings where supported.
 - Delete exported protected images from your gallery.
 - Clear app data or uninstall the app to remove private app storage.
 
