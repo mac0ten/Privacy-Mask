@@ -10,6 +10,7 @@ Gallery Privacy Mask Protect helps you find and redact private information in sc
 - The app does not upload your screenshots or photos for scanning or redaction.
 - The app does not sell personal data or use an account system.
 - The app displays ads through Google AdMob.
+- Optional auto-redaction can overwrite newly added images only when you enable overwrite behavior.
 - The optional OpenAI privacy-filter model is downloaded to your device and used locally when enabled.
 
 ## Information the app accesses
@@ -20,7 +21,7 @@ The app may access:
 - Images you share directly into the app from another app.
 - Basic image metadata from Android MediaStore, such as display name, size, folder name, and modified date, so the gallery can be shown and sorted.
 - Text, face, barcode, QR code, and privacy-detection results created while scanning an image.
-- App settings, such as privacy mode, redaction style, face detection, barcode detection, metadata stripping, overwrite behavior, and local model preferences.
+- App settings, such as privacy mode, redaction style, face detection, barcode detection, metadata stripping, overwrite behavior, auto-redaction, and local model preferences.
 - Advertising identifiers and ad interaction signals used by Google AdMob to load, measure, and protect ads from abuse, subject to Google's policies and user device settings.
 
 ## How the app uses this information
@@ -30,6 +31,7 @@ The app uses allowed images and scan results to:
 - Show your image gallery inside the app.
 - Detect possible private information, including names, phone numbers, emails, addresses, IDs, cards, faces, barcodes, QR codes, dates, and secrets.
 - Let you preview, edit, protect, export, restore, and rescan protected images.
+- Automatically protect newly added images if you enable both overwrite behavior and auto-redaction.
 - Keep scan status and recent protected items available inside the app.
 
 ## On-device processing
@@ -71,6 +73,8 @@ Protected exports are saved as PNG files through Android MediaStore. By default,
 
 If you enable overwrite behavior and Android grants write access, the app can save the protected result back to the original gallery item. In that flow, the app may keep a private copy of the original source so you can restore it later.
 
+If you enable auto-redaction for new images, the app can scan newly added gallery images and overwrite them with protected versions after Android grants write access. Auto-redaction is disabled unless overwrite behavior is enabled.
+
 The metadata stripping setting is intended to avoid carrying over original EXIF metadata, such as location metadata, when exporting protected PNG files.
 
 ## Sharing
@@ -90,6 +94,7 @@ You can:
 - Revoke photo/media permissions in Android Settings.
 - Use Android selected-photo access where available.
 - Turn detection options on or off in Settings.
+- Turn overwrite behavior and auto-redaction on or off in Settings.
 - Remove the downloaded privacy model in Settings.
 - Reset or limit your advertising ID in Android settings where supported.
 - Delete exported protected images from your gallery.
